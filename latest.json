@@ -1,10 +1,11 @@
 {
-  "versionCode": 29,
-  "versionName": "1.9.7",
-  "apkUrl": "https://github.com/Binura-Weragoda/Binura-ImageToPDF-Updates/releases/download/v1.9.7/app-release.3.apk",
-  "sha256": "fd935c10a857e93158aa8d7559da2bdc1f9a115968067451a64092c209cea658",
+  "versionCode": 30,
+  "versionName": "1.9.8",
+  "apkUrl": "https://github.com/Binura-Weragoda/Binura-ImageToPDF-Updates/releases/download/v1.9.8/app-release.4.apk",
+  "sha256": "a6e85a5f6cbbefbaef329fa3b0dd29d143327d23a14d8847d0c9188f44ba010b",
   "releaseNotes": [
-    "Improved PDF pinch-zoom smoothness by coalescing rapid scroll corrections to display frames.",
-    "Preserved the stable live pinch-zoom interaction and PDF memory protections."
+    "Increased the maximum selection to 200 images per PDF.",
+    "Added selected-image count and guidance for adding images in multiple picker batches.",
+    "Added tests for selection limits, duplicate handling, and generating a valid 200-page PDF."
   ]
 }
