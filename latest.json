@@ -1,13 +1,13 @@
 {
-  "versionCode": 31,
-  "versionName": "1.9.9",
-  "apkUrl": "https://github.com/Binura-Weragoda/Binura-ImageToPDF-Updates/releases/download/v1.9.9/app-release.apk",
-  "sha256": "74c0436a326bee8ee736c040b7617948de0d98524c9022ea357ecdab2b33f11b",
+  "versionCode": 32,
+  "versionName": "1.9.10",
+  "apkUrl": "https://github.com/Binura-Weragoda/Binura-ImageToPDF-Updates/releases/download/v1.9.10/app-release.1.apk",
+  "sha256": "956cec1d203e43992cb895a92140815662239c2fc6432987141e996d9c5fbe1d",
   "releaseNotes": [
-    "Improved automatic update checks when the app launches and returns to the foreground.",
-    "Added up to three attempts for temporary update-metadata network failures, with short retry delays.",
-    "Disabled HTTP caching for update metadata to help prevent stale update information.",
-    "Throttled update checks and prevented the same dismissed release prompt from repeatedly appearing during one app session.",
-    "Preserved APK SHA-256, package name, version-code, and signing-certificate verification."
+    "Improved PDF creation quality: Original is now the default for new installs, with higher resolution and maximum JPEG quality for transformed images.",
+    "Preserved PNG screenshots and document pages with lossless RGB compression in Original mode.",
+    "Improved built-in PDF viewer sharpness at high zoom by rendering visible page areas as high-resolution tiles.",
+    "Increased adaptive preview quality while retaining bounded tile sizes, memory-aware caching, and rendering safeguards.",
+    "Kept the existing signing identity, automatic updater verification, Google ML Kit document scanner, and 200-image PDF support."
   ]
 }
