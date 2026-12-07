@@ -1,13 +1,13 @@
 {
-  "versionCode": 32,
-  "versionName": "1.9.10",
-  "apkUrl": "https://github.com/Binura-Weragoda/Binura-ImageToPDF-Updates/releases/download/v1.9.10/app-release.1.apk",
-  "sha256": "956cec1d203e43992cb895a92140815662239c2fc6432987141e996d9c5fbe1d",
+  "versionCode": 33,
+  "versionName": "1.9.11",
+  "apkUrl": "https://github.com/Binura-Weragoda/Binura-ImageToPDF-Updates/releases/download/v1.9.11/app-release.apk",
+  "sha256": "977f33e73cf56c2479bebc7d587d797ac696e15451914a36077297b7d67e8fa4",
   "releaseNotes": [
-    "Improved PDF creation quality: Original is now the default for new installs, with higher resolution and maximum JPEG quality for transformed images.",
-    "Preserved PNG screenshots and document pages with lossless RGB compression in Original mode.",
-    "Improved built-in PDF viewer sharpness at high zoom by rendering visible page areas as high-resolution tiles.",
-    "Increased adaptive preview quality while retaining bounded tile sizes, memory-aware caching, and rendering safeguards.",
-    "Kept the existing signing identity, automatic updater verification, Google ML Kit document scanner, and 200-image PDF support."
+    "Improved built-in PDF viewer clarity using Android's screen-oriented rendering mode.",
+    "Added adaptive 1.25x viewer sampling on standard-memory devices while keeping baseline sampling on constrained devices.",
+    "Improved page preview filtering and increased the bounded preview resolution while high-resolution tiles load.",
+    "Improved tile-rendering resilience so an individual failed tile does not discard successfully rendered neighbouring tiles.",
+    "Preserved the existing signing identity, automatic updater verification, Google ML Kit document scanner, Original PDF quality improvements, and 200-image PDF support."
   ]
 }
