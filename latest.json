@@ -1,13 +1,12 @@
 {
-  "versionCode": 33,
-  "versionName": "1.9.11",
-  "apkUrl": "https://github.com/Binura-Weragoda/Binura-ImageToPDF-Updates/releases/download/v1.9.11/app-release.apk",
-  "sha256": "977f33e73cf56c2479bebc7d587d797ac696e15451914a36077297b7d67e8fa4",
+  "versionCode": 34,
+  "versionName": "1.9.12",
+  "apkUrl": "https://github.com/Binura-Weragoda/Binura-ImageToPDF-Updates/releases/download/v1.9.12/app-release.1.apk",
+  "sha256": "379ed13117c25d53209f451886e45e4a8a29e447e89769d8dc96ec12c873536e",
   "releaseNotes": [
-    "Improved built-in PDF viewer clarity using Android's screen-oriented rendering mode.",
-    "Added adaptive 1.25x viewer sampling on standard-memory devices while keeping baseline sampling on constrained devices.",
-    "Improved page preview filtering and increased the bounded preview resolution while high-resolution tiles load.",
-    "Improved tile-rendering resilience so an individual failed tile does not discard successfully rendered neighbouring tiles.",
-    "Preserved the existing signing identity, automatic updater verification, Google ML Kit document scanner, Original PDF quality improvements, and 200-image PDF support."
+    "Improved normal PDF page viewing sharpness with higher-resolution rendering at fit-to-width, not only when zooming in.",
+    "Increased viewer sampling to 1.5x on standard-memory devices and 1.25x on constrained devices.",
+    "Kept device-aware bitmap pixel and dimension caps, with visible-area tiles for oversized pages.",
+    "Preserved smooth pinch zoom, tile rendering safeguards, existing signing identity, automatic updater verification, Google ML Kit document scanner, Original PDF creation quality, and 200-image PDF support."
   ]
 }
